@@ -13,6 +13,10 @@ os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 def home():
     return render_template("index.html")
 
+@app.route("/favicon.ico")
+def favicon():
+    return "", 204
+
 @app.route("/predict", methods=["POST"])
 def predict():
     resume = request.files["resume"]

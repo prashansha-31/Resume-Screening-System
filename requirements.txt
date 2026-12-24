@@ -3,4 +3,3 @@ scikit-learn
 nltk
 pdfminer.six
 gunicorn
-uvicorn
